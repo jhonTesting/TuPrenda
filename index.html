@@ -945,7 +945,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
           const boxW = 144 * sc * k, half = 72 * sc * k * .85;
           let minW = 1e9;
           for (let y = Math.max(0, Math.floor(o.py - half)); y <= Math.min(lo.length - 1, Math.ceil(o.py + half)); y++) if (lo[y] >= 0) minW = Math.min(minW, hi[y] - lo[y]);
-          const avail = minW * (o.fitK || .94) - 14;
+          const avail = minW * (o.fitK || 1) - 8;
           if (minW < 1e9 && boxW > avail) sc *= Math.max(.3, avail / boxW); else break;
         }
         o = Object.assign({}, o, { sc: sc });
