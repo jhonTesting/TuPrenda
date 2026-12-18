@@ -668,7 +668,7 @@ body.v-home #add,body.v-home .bar-sum{display:none}
   TZ.esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
   TZ.cop = n => '$' + Math.round(n).toLocaleString('es-CO');
   TZ.HEX = /^#[0-9a-fA-F]{6}$/;
-  TZ.IMG = /^(\/uploads\/[a-f0-9]{16}\.(png|jpg|webp)|disenos\/(t\/)?[a-z0-9-]+\.(png|jpg)|data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+)$/;
+  TZ.IMG = /^(\/uploads\/[a-f0-9]{16}\.(png|jpg|webp)|disenos\/(t\/)?[a-z0-9-]+\.(png|jpg)|[dt]-[a-z0-9-]+\.(png|jpg)|data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+)$/;
   TZ.isLight = hex => {
     const n = parseInt(hex.slice(1), 16);
     return (((n >> 16) * 299) + (((n >> 8) & 255) * 587) + ((n & 255) * 114)) / 1000 > 150;
